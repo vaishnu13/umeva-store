@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shopping Bag — UMEVA</title>
+  <meta name="description" content="UMEVA Shopping Bag, Coupon Codes & Checkout." />
+  <meta name="theme-color" content="#050506" />
+  <link rel="icon" type="image/svg+xml" href="assets/symbols/umeva-logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css?v=20261226b" />
+  <script src="https://checkout.razorpay.com/v1/checkout.js" defer></script>
+</head>
+<body data-page="cart">
+  <div class="umeva-curtain" id="umevaCurtain" aria-hidden="true">
+    <img src="assets/symbols/umeva-logo.svg" alt="" />
+  </div>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header is-scrolled" id="siteHeader">
+    <div class="header-inner">
+      <button class="icon-btn mobile-menu-btn" id="mobileMenuBtn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mobileNav">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
+          <line x1="3" y1="8" x2="21" y2="8" />
+          <line x1="3" y1="16" x2="21" y2="16" />
+        </svg>
+      </button>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="men.html">Men</a>
+        <a href="women.html">Women</a>
+        <a href="collections.html">Collections</a>
+        <a href="drops.html">Drops</a>
+      </nav>
+      <a href="index.html" class="brand-mark" aria-label="UMEVA">
+        <img src="assets/symbols/umeva-logo.svg" alt="" width="34" height="20" class="brand-crest-img" />
+        <span class="brand-wordmark">UMEVA</span>
+      </a>
+      <div class="header-actions">
+        <a href="login.html" class="text-btn hide-mobile" id="headerAuthLink">Sign In</a>
+        <button class="text-btn hide-mobile" id="openSizeGuideHeader" type="button">Sizing</button>
+        <button class="text-btn cart-trigger is-current" id="openCartBtn" type="button" aria-label="Shopping Bag">
+          Bag (<span id="cartCount">0</span>)
+        </button>
+      </div>
+    </div>
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <a href="men.html">Men</a>
+      <a href="women.html">Women</a>
+      <a href="collections.html">Collections</a>
+      <a href="drops.html">Drops</a>
+      <a href="login.html">Sign In</a>
+      <button type="button" id="openSizeGuideMobile">Sizing</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Order Review • First Order 15% OFF</p>
+        <h1>Shopping Bag</h1>
+        <p>Sign in with your email or apply code <strong>UMEVA15</strong> below to unlock <strong>15% OFF</strong> your first order.</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:52px;">
+      <div class="container cart-page-grid">
+        <div class="cart-list-panel" id="cartPageItems">
+          <!-- Populated by js/app.js -->
+        </div>
+
+        <aside class="cart-summary-panel" aria-label="Order summary">
+          <p class="eyebrow">Order Summary</p>
+          <div class="summary-row" style="margin-bottom:10px;">
+            <span>Subtotal</span>
+            <span id="cartPageSubtotal">₹0</span>
+          </div>
+          <div class="summary-row discount-row hidden" id="cartPageDiscountRow" style="margin-bottom:10px;">
+            <span>Promo Discount</span>
+            <span id="cartPageDiscount">−₹0</span>
+          </div>
+          <div class="summary-row" style="margin-bottom:16px;">
+            <span>Shipping (India)</span>
+            <span>Complimentary</span>
+          </div>
+
+          <div class="coupon-box">
+            <span class="option-label" style="margin-bottom:4px;">Promo Code / Coupon</span>
+            <form class="coupon-row" id="couponForm">
+              <label class="sr-only" for="couponInput">Coupon code</label>
+              <input id="couponInput" type="text" placeholder="Enter UMEVA15" />
+              <button class="btn-solid" type="submit" style="padding:10px 16px;">Apply</button>
+            </form>
+            <div class="coupon-chips">
+              <button type="button" class="coupon-chip" data-apply-coupon="UMEVA15">UMEVA15 (15% First Order)</button>
+              <button type="button" class="coupon-chip" data-apply-coupon="ARCHIVE10">ARCHIVE10 (10% Off)</button>
+            </div>
+            <p class="form-note" id="couponMessage" aria-live="polite"></p>
+          </div>
+
+          <div class="summary-row total" style="padding-top:12px;border-top:1px solid var(--line-soft);margin-bottom:18px;">
+            <span>Total Payable</span>
+            <span id="cartPageTotal">₹0</span>
+          </div>
+
+          <div style="display:grid;gap:10px;">
+            <button class="btn-solid full-width" type="button" id="proceedCheckoutBtn">Proceed to Checkout</button>
+            <button class="btn-hairline full-width" type="button" id="whatsappBagBtn">Order via WhatsApp Concierge</button>
+            <a href="login.html" class="editorial-link" style="text-align:center;margin-top:8px;">Sign in with Email for 15% First Order →</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <div>
+        <div class="footer-brand">UMEVA</div>
+        <p class="footer-meta">You-MEH-vah &nbsp;•&nbsp; Soft Luxury &nbsp;•&nbsp; Unisex</p>
+        <p class="footer-meta">Est. 2026 &nbsp;|&nbsp; India → Worldwide</p>
+      </div>
+      <div class="footer-links">
+        <a href="men.html">Men</a>
+        <a href="women.html">Women</a>
+        <a href="collections.html">Collections</a>
+        <a href="drops.html">Drops &amp; 3D Studio</a>
+        <button type="button" class="link-like" id="openSizeGuideFooter">Sizing Guide</button>
+      </div>
+      <div class="footer-links">
+        <a href="login.html">Email Sign In</a>
+        <a href="https://instagram.com/umeva.in" target="_blank" rel="noopener noreferrer">Instagram @umeva.in</a>
+        <a href="mailto:concierge@umeva.store">concierge@umeva.store</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 UMEVA. All rights reserved.</span>
+      <span>umeva.store</span>
+    </div>
+  </footer>
+
+  <!-- Checkout & Size Matrix Modals -->
+  <dialog class="modal-dialog checkout-dialog" id="checkoutDialog" aria-labelledby="checkoutTitle">
+    <div class="dialog-header">
+      <h2 id="checkoutTitle">Secure Checkout</h2>
+      <button class="icon-btn" type="button" data-close-dialog="checkoutDialog" aria-label="Close">✕</button>
+    </div>
+    <form class="checkout-form" id="checkoutForm">
+      <div class="checkout-grid">
+        <label>Full Name<input type="text" name="name" required placeholder="Full name" autocomplete="name" /></label>
+        <label>Phone<input type="tel" name="phone" required placeholder="+91 98765 43210" autocomplete="tel" /></label>
+        <label class="span-2">Email<input type="email" name="email" required placeholder="you@example.com" autocomplete="email" /></label>
+        <label class="span-2">Address<input type="text" name="address" required placeholder="House / Street / Area" autocomplete="street-address" /></label>
+        <label>City<input type="text" name="city" required placeholder="Hyderabad" /></label>
+        <label>Pincode<input type="text" name="pincode" required pattern="[0-9]{6}" maxlength="6" placeholder="500001" /></label>
+      </div>
+      <div class="payment-method-box">
+        <span class="option-label" style="margin-bottom:8px;">Select Payment Method</span>
+        <div class="payment-methods" role="radiogroup" aria-label="Payment method">
+          <button type="button" class="pay-method-btn is-active" data-pay-method="PhonePe">PhonePe</button>
+          <button type="button" class="pay-method-btn" data-pay-method="Paytm">Paytm</button>
+          <button type="button" class="pay-method-btn" data-pay-method="Google Pay">GPay</button>
+          <button type="button" class="pay-method-btn" data-pay-method="UPI QR">Any UPI</button>
+          <button type="button" class="pay-method-btn" data-pay-method="Razorpay">Card / NetBanking</button>
+        </div>
+      </div>
+
+      <div class="payment-summary">
+        <div class="summary-row total"><span>Total Payable</span><span id="checkoutTotal">₹0</span></div>
+        <p class="checkout-hint" id="checkoutMethodHint">Pay via PhonePe UPI, Paytm, Google Pay, or Card.</p>
+      </div>
+
+      <div class="upi-panel hidden" id="upiPayPanel">
+        <div class="upi-qr-wrap" id="upiQrWrap"></div>
+        <p class="upi-panel-title" id="upiPanelTitle">Complete payment in PhonePe</p>
+        <p class="upi-panel-sub" id="upiPanelSub"></p>
+        <a href="#" class="btn-solid full-width hidden" id="upiDeepLinkBtn" style="text-align:center;">Open UPI App</a>
+        <label class="upi-utr-label">
+          UPI Transaction / UTR Reference (12 digits)
+          <input type="text" id="upiUtrInput" placeholder="e.g. 436128901234 (or TEST1234 in preview)" />
+        </label>
+        <button class="btn-solid full-width" type="button" id="confirmUpiOrderBtn">Confirm Payment &amp; Place Order</button>
+      </div>
+
+      <div class="checkout-actions" id="checkoutSubmitRow">
+        <button class="btn-solid full-width" type="submit" id="checkoutPayBtn">Proceed to Pay</button>
+        <button class="btn-hairline full-width" type="button" id="checkoutWhatsAppBtn">Confirm via WhatsApp</button>
+      </div>
+      <p class="form-note" id="checkoutMessage" aria-live="polite"></p>
+    </form>
+
+    <div class="order-confirmed-box hidden" id="orderConfirmedBox" aria-live="polite">
+      <div class="confirmed-badge">✓</div>
+      <p class="eyebrow" style="color:var(--gold);">Order Confirmed</p>
+      <h3 class="confirmed-title">Thank You for Choosing UMEVA</h3>
+      <p class="confirmed-sub" id="confirmedOrderSub">Your order has been registered.</p>
+      <div class="confirmed-meta" id="confirmedOrderMeta"></div>
+      <div style="display:grid;gap:10px;margin-top:20px;">
+        <button class="btn-solid full-width" type="button" id="printReceiptBtn">Save / Print Receipt</button>
+        <a href="collections.html" class="btn-hairline full-width" style="text-align:center;">Continue Shopping</a>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog class="modal-dialog" id="sizeGuideDialog" aria-labelledby="sizeGuideTitle">
+    <div class="dialog-header">
+      <h2 id="sizeGuideTitle">Complete Size &amp; Fit Matrix</h2>
+      <button class="icon-btn" type="button" data-close-dialog="sizeGuideDialog" aria-label="Close">✕</button>
+    </div>
+    <p class="body-text">Measurements in inches. Architectural drop-shoulder silhouette.</p>
+    <p class="eyebrow" style="margin:22px 0 4px;">Tops, Tees, Hoodies &amp; Crewnecks (XS – XXL)</p>
+    <table class="size-table">
+      <thead><tr><th>Size</th><th>Chest</th><th>Length</th><th>Shoulder</th></tr></thead>
+      <tbody>
+        <tr><td>XS</td><td>40"</td><td>26"</td><td>19"</td></tr>
+        <tr><td>S</td><td>42"</td><td>27"</td><td>20"</td></tr>
+        <tr><td>M</td><td>44"</td><td>28"</td><td>21"</td></tr>
+        <tr><td>L</td><td>46"</td><td>29"</td><td>22"</td></tr>
+        <tr><td>XL</td><td>48"</td><td>30"</td><td>23"</td></tr>
+        <tr><td>XXL</td><td>50"</td><td>31"</td><td>24"</td></tr>
+      </tbody>
+    </table>
+    <p class="eyebrow" style="margin:24px 0 4px;">Footwear &amp; Sneakers (UK 6 – 11)</p>
+    <table class="size-table">
+      <thead><tr><th>UK</th><th>EU</th><th>US</th><th>Length</th></tr></thead>
+      <tbody>
+        <tr><td>UK 6</td><td>40</td><td>7</td><td>25.0 cm</td></tr>
+        <tr><td>UK 7</td><td>41</td><td>8</td><td>25.8 cm</td></tr>
+        <tr><td>UK 8</td><td>42</td><td>9</td><td>26.7 cm</td></tr>
+        <tr><td>UK 9</td><td>43</td><td>10</td><td>27.5 cm</td></tr>
+        <tr><td>UK 10</td><td>44</td><td>11</td><td>28.3 cm</td></tr>
+        <tr><td>UK 11</td><td>45</td><td>12</td><td>29.2 cm</td></tr>
+      </tbody>
+    </table>
+  </dialog>
+
+  <script type="module" src="js/app.js?v=20261226b"></script>
+</body>
+</html>

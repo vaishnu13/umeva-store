@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <defs>
+    <linearGradient id="g2" x1="25" y1="40" x2="175" y2="160" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f5e4b8"/>
+      <stop offset="52%" stop-color="#d4b475"/>
+      <stop offset="100%" stop-color="#9c7838"/>
+    </linearGradient>
+  </defs>
+  <!-- Pure Symbol 2: Eclipse Blade (Zero Letters) -->
+  <path d="M22 126C56 106 88 68 178 46C140 76 112 118 96 154C88 128 70 116 22 126Z" fill="url(#g2)"/>
+  <circle cx="148" cy="118" r="24" stroke="url(#g2)" stroke-width="6"/>
+  <path d="M126 118H170" stroke="#050506" stroke-width="5"/>
+</svg>

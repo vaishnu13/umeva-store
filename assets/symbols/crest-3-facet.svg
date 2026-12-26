@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220" fill="none">
+  <defs>
+    <linearGradient id="c3" x1="36" y1="16" x2="164" y2="204" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f2e1b3"/>
+      <stop offset="50%" stop-color="#cfb070"/>
+      <stop offset="100%" stop-color="#9e7f42"/>
+    </linearGradient>
+  </defs>
+  <!-- Crest 03: Atelier Facet (Architectural hex shield, crisp monoline U-M-V) -->
+  <g stroke="url(#c3)" stroke-width="4.4" stroke-linejoin="miter" stroke-linecap="square">
+    <!-- Outer crisp hexagonal shield -->
+    <path d="M100 20 L162 56 V142 L100 198 L38 142 V56 Z"/>
+    <!-- Inner faceted M-crown -->
+    <path d="M56 130 V72 L100 112 L144 72 V130"/>
+    <!-- Inner lower U-V chevron base -->
+    <path d="M56 130 L100 172 L144 130"/>
+    <!-- Central diamond axis -->
+    <path d="M100 42 L116 60 L100 78 L84 60 Z"/>
+    <path d="M100 78 L100 172"/>
+    <!-- Side diagonal structural ties -->
+    <path d="M38 56 L84 60"/>
+    <path d="M162 56 L116 60"/>
+    <path d="M74 106 L100 132 L126 106"/>
+  </g>
+</svg>

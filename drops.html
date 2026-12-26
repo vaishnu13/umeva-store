@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Drops &amp; 3D Studio — UMEVA</title>
+  <meta name="description" content="UMEVA Limited Drops, Release Calendar, and Interactive 3D Showroom." />
+  <meta name="theme-color" content="#050506" />
+  <link rel="icon" type="image/svg+xml" href="assets/symbols/umeva-logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css?v=20261226" />
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js" defer></script>
+  <script src="https://checkout.razorpay.com/v1/checkout.js" defer></script>
+</head>
+<body data-page="drops">
+    <!-- Inter-Page Curtain -->
+  <div class="umeva-curtain" id="umevaCurtain" aria-hidden="true">
+    <img src="assets/symbols/umeva-logo.svg" alt="" />
+  </div>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header is-scrolled" id="siteHeader">
+    <div class="header-inner">
+      <button class="icon-btn mobile-menu-btn" id="mobileMenuBtn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mobileNav">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
+          <line x1="3" y1="8" x2="21" y2="8" />
+          <line x1="3" y1="16" x2="21" y2="16" />
+        </svg>
+      </button>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="men.html">Men</a>
+        <a href="women.html">Women</a>
+        <a href="collections.html">Collections</a>
+        <a href="drops.html" class="is-current">Drops</a>
+      </nav>
+      <a href="index.html" class="brand-mark" aria-label="UMEVA">
+        <img src="assets/symbols/umeva-logo.svg" alt="" width="34" height="20" class="brand-crest-img" />
+        <span class="brand-wordmark">UMEVA</span>
+      </a>
+      <div class="header-actions">
+        <button class="text-btn hide-mobile" id="openSizeGuideHeader" type="button">Sizing</button>
+        <a href="login.html" class="text-btn hide-mobile" id="headerAuthLink">Sign In</a>
+        <button class="text-btn cart-trigger" id="openCartBtn" type="button" aria-label="Shopping Bag">
+          Bag (<span id="cartCount">0</span>)
+        </button>
+      </div>
+    </div>
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <a href="men.html">Men</a>
+      <a href="women.html">Women</a>
+      <a href="collections.html">Collections</a>
+      <a href="drops.html">Drops</a>
+      <button type="button" id="openSizeGuideMobile">Sizing</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Limited Small-Batch Calendar • Est. 2026</p>
+        <h1>Drops &amp; Releases</h1>
+        <p>Numbered capsules built around heavyweight fabric, restrained silhouettes, and zero overproduction. Live now plus our 2027 roadmap.</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:64px;">
+      <div class="container">
+        <!-- Release Calendar Timeline -->
+        <div class="calendar-strip" aria-label="Release calendar">
+          <div class="cal-item is-live">
+            <span class="cal-date">Live Now • Dec 2026</span>
+            <h4>Drop 01: Quiet Power</h4>
+            <p>21 Core Essentials • Made to order</p>
+          </div>
+          <div class="cal-item">
+            <span class="cal-date">Feb 2027</span>
+            <h4>Drop 02: Monolith Tech</h4>
+            <p>Track Jackets &amp; Utility Cargos</p>
+          </div>
+          <div class="cal-item">
+            <span class="cal-date">Apr 2027</span>
+            <h4>Drop 03: Ivory Studio</h4>
+            <p>Women's Co-ords &amp; Lounge</p>
+          </div>
+          <div class="cal-item">
+            <span class="cal-date">Q2 2027</span>
+            <h4>Drop 04: Footwear Lab</h4>
+            <p>Running, Court &amp; Recovery Slides</p>
+          </div>
+        </div>
+
+        <!-- 6 Visual Drop Capsules -->
+        <div class="section-head" style="margin-bottom:34px;">
+          <div>
+            <p class="eyebrow">Capsule Archive</p>
+            <h2 class="section-title">All Drop Releases</h2>
+          </div>
+          <a href="catalog.html" class="editorial-link primary">View 1,332-SKU Study Catalog →</a>
+        </div>
+
+        <div class="drops-grid">
+          <article class="drop-card">
+            <div class="drop-media">
+              <img src="assets/img/product-tee.jpg" alt="Drop 01 — Quiet Power" loading="lazy" />
+              <span class="drop-status live">Live Now</span>
+              <span class="drop-num">01</span>
+            </div>
+            <div class="drop-body">
+              <span class="drop-meta">Dec 2026 • Core Archive</span>
+              <h3>Quiet Power Essentials</h3>
+              <p>240 GSM obsidian &amp; ivory tees, 400 GSM French terry hoodies, and 360 GSM brushed crewnecks.</p>
+              <div class="drop-foot">
+                <span class="drop-qty">21 Pieces</span>
+                <a href="collections.html" class="editorial-link primary">Shop Now</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="drop-card">
+            <div class="drop-media">
+              <img src="assets/img/product-track-jacket.jpg" alt="Drop 02 — Monolith Technical" loading="lazy" />
+              <span class="drop-status">Early Access</span>
+              <span class="drop-num">02</span>
+            </div>
+            <div class="drop-body">
+              <span class="drop-meta">Feb 2027 • Outerwear</span>
+              <h3>Monolith Technical</h3>
+              <p>Matte funnel-neck track jackets with concealed 2-way zippers paired with wide-leg utility cargos.</p>
+              <div class="drop-foot">
+                <span class="drop-qty">150 Sets</span>
+                <a href="#private-list" class="editorial-link">Join List</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="drop-card">
+            <div class="drop-media">
+              <img src="assets/img/product-women-coord.jpg" alt="Drop 03 — Ivory Studio Women" loading="lazy" />
+              <span class="drop-status">Upcoming</span>
+              <span class="drop-num">03</span>
+            </div>
+            <div class="drop-body">
+              <span class="drop-meta">Apr 2027 • Women</span>
+              <h3>Ivory Quiet-Luxury Sets</h3>
+              <p>Double-faced 260 GSM bone-ivory cropped tees and wide-leg tailored lounge trousers built as a uniform.</p>
+              <div class="drop-foot">
+                <span class="drop-qty">100 Sets</span>
+                <a href="#private-list" class="editorial-link">Notify Me</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="drop-card">
+            <div class="drop-media">
+              <img src="assets/img/product-cargo-trouser.jpg" alt="Drop 04 — Utility Bottoms" loading="lazy" />
+              <span class="drop-status">Early Access</span>
+              <span class="drop-num">04</span>
+            </div>
+            <div class="drop-body">
+              <span class="drop-meta">May 2027 • Bottoms</span>
+              <h3>Architectural Utility</h3>
+              <p>300 GSM washed twill cargos, open-hem 380 GSM sweatpants, and tailored studio shorts with bungee hems.</p>
+              <div class="drop-foot">
+                <span class="drop-qty">120 Pieces</span>
+                <a href="#private-list" class="editorial-link">Join List</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="drop-card">
+            <div class="drop-media">
+              <img src="assets/img/product-tote.jpg" alt="Drop 05 — Sovereign Leather Handbags & Headwear" loading="lazy" />
+              <span class="drop-status">In Design</span>
+              <span class="drop-num">05</span>
+            </div>
+            <div class="drop-body">
+              <span class="drop-meta">Women's Luxury Objects</span>
+              <h3>Handbags &amp; Headwear</h3>
+              <p>Structured pebbled-leather top-handle handbags with brushed gold Forward Strike clasps, crossbody silhouettes, and twill caps.</p>
+              <div class="drop-foot">
+                <span class="drop-qty">4 Objects</span>
+                <a href="collections.html" class="editorial-link primary">View Objects</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="drop-card">
+            <div class="drop-media">
+              <img src="assets/img/hero-campaign-duo.jpg" alt="Drop 06 — Founders Collector Box" loading="lazy" />
+              <span class="drop-status">Numbered 001–050</span>
+              <span class="drop-num">06</span>
+            </div>
+            <div class="drop-body">
+              <span class="drop-meta">Collector Edition</span>
+              <h3>Founders Duo Box</h3>
+              <p>Matching His &amp; Hers silhouettes inside a matte obsidian gold-stamped archive box with signed release card.</p>
+              <div class="drop-foot">
+                <span class="drop-qty">50 Boxes</span>
+                <a href="#private-list" class="editorial-link">Reserve</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive 3D Showroom -->
+    <section class="section showroom-section" id="showroom" style="border-top:1px solid var(--line-soft);">
+      <div class="container showroom-grid">
+        <div class="showroom-copy">
+          <p class="eyebrow">Digital Atelier</p>
+          <h2 class="section-title">Interactive 3D Showroom</h2>
+          <p class="body-text">Load any finalized <code>.glb</code> or <code>.gltf</code> 3D garment model right here to inspect drape, seams, and monochrome Forward Strike placement in 360°.</p>
+          <label class="editorial-upload-btn"><input type="file" id="localModelInput" accept=".glb,.gltf" hidden />Load 3D Garment (.glb / .gltf)</label>
+          <p class="upload-status" id="modelStatus">Showing studio campaign preview. Ready for your 3D files.</p>
+        </div>
+        <div class="showroom-frame">
+          <img id="showroomPoster" src="assets/img/product-hoodie.jpg" alt="UMEVA Heavyweight Hoodie Preview" class="showroom-poster" loading="lazy" />
+          <model-viewer id="atelierModelViewer" class="hidden" camera-controls auto-rotate shadow-intensity="1.1" environment-image="neutral" exposure="0.95" alt="UMEVA Interactive 3D Garment"></model-viewer>
+        </div>
+      </div>
+    </section>
+
+    <!-- Private Client List -->
+    <section class="wordmark-band" id="private-list">
+      <div class="wordmark-art"><img src="assets/img/umeva-wordmark.jpg" alt="UMEVA EST. 2026" loading="lazy" /></div>
+      <div class="waitlist-inner">
+        <p class="eyebrow">Private Client List</p>
+        <h2 class="section-title">Unlock Early Drop Access</h2>
+        <p class="body-text">Private passwords, 24-hour early access, and founding-member numbering on every future release.</p>
+        <form class="waitlist-form" id="waitlistForm">
+          <input id="waitlistInput" type="text" required placeholder="Email or @instagram" autocomplete="email" />
+          <button type="submit" class="btn-solid">Request Access</button>
+        </form>
+        <p class="form-note" id="waitlistMessage" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <div>
+        <div class="footer-brand">UMEVA</div>
+        <p class="footer-meta">You-MEH-vah &nbsp;•&nbsp; Soft Luxury &nbsp;•&nbsp; Unisex</p>
+        <p class="footer-meta">Est. 2026 &nbsp;|&nbsp; India → Worldwide</p>
+      </div>
+      <div class="footer-links">
+        <a href="men.html">Men</a>
+        <a href="women.html">Women</a>
+        <a href="collections.html">Collections</a>
+        <a href="drops.html">Drops &amp; 3D Studio</a>
+        <button type="button" class="link-like" id="openSizeGuideFooter">Sizing Guide</button>
+      </div>
+      <div class="footer-links">
+        <a href="https://instagram.com/umeva.in" target="_blank" rel="noopener noreferrer">Instagram @umeva.in</a>
+        <a href="mailto:concierge@umeva.store">concierge@umeva.store</a>
+        <span class="footer-meta">Razorpay &amp; UPI Checkout</span>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 UMEVA. All rights reserved.</span>
+      <span>umeva.store</span>
+    </div>
+  </footer>
+
+  <!-- Shared Bag, Checkout & Size Matrix Modals -->
+  <dialog class="drawer-dialog" id="cartDialog" aria-labelledby="cartTitle">
+    <div class="dialog-header">
+      <h2 id="cartTitle">Shopping Bag (<span id="cartDrawerCount">0</span>)</h2>
+      <button class="icon-btn" type="button" data-close-dialog="cartDialog" aria-label="Close bag">✕</button>
+    </div>
+    <div class="drawer-body" id="cartItems"></div>
+    <div class="drawer-footer">
+      <div class="summary-row"><span>Shipping</span><span>Complimentary</span></div>
+      <div class="summary-row total"><span>Total</span><span id="cartTotal">₹0</span></div>
+      <button class="btn-solid full-width" type="button" id="proceedCheckoutBtn">Proceed to Checkout</button>
+      <button class="btn-hairline full-width" type="button" id="whatsappBagBtn">Order via WhatsApp Concierge</button>
+    </div>
+  </dialog>
+
+  <dialog class="modal-dialog checkout-dialog" id="checkoutDialog" aria-labelledby="checkoutTitle">
+    <div class="dialog-header">
+      <h2 id="checkoutTitle">Checkout</h2>
+      <button class="icon-btn" type="button" data-close-dialog="checkoutDialog" aria-label="Close">✕</button>
+    </div>
+    <form class="checkout-form" id="checkoutForm">
+      <div class="checkout-grid">
+        <label>Full Name<input type="text" name="name" required placeholder="Full name" autocomplete="name" /></label>
+        <label>Phone<input type="tel" name="phone" required placeholder="+91 98765 43210" autocomplete="tel" /></label>
+        <label class="span-2">Email<input type="email" name="email" required placeholder="you@example.com" autocomplete="email" /></label>
+        <label class="span-2">Address<input type="text" name="address" required placeholder="House / Street / Area" autocomplete="street-address" /></label>
+        <label>City<input type="text" name="city" required placeholder="Hyderabad" /></label>
+        <label>Pincode<input type="text" name="pincode" required pattern="[0-9]{6}" maxlength="6" placeholder="500001" /></label>
+      </div>
+      <div class="payment-summary">
+        <div class="summary-row total"><span>Total</span><span id="checkoutTotal">₹0</span></div>
+        <p class="checkout-hint">Razorpay UPI / Cards ready. Add your live Key ID in <code>js/config.js</code> after KYC.</p>
+      </div>
+      <div class="checkout-actions">
+        <button class="btn-solid full-width" type="submit">Pay with Razorpay</button>
+        <button class="btn-hairline full-width" type="button" id="checkoutWhatsAppBtn">Confirm via WhatsApp</button>
+      </div>
+      <p class="form-note" id="checkoutMessage" aria-live="polite"></p>
+    </form>
+  </dialog>
+
+  <dialog class="modal-dialog" id="sizeGuideDialog" aria-labelledby="sizeGuideTitle">
+    <div class="dialog-header">
+      <h2 id="sizeGuideTitle">Complete Size &amp; Fit Matrix</h2>
+      <button class="icon-btn" type="button" data-close-dialog="sizeGuideDialog" aria-label="Close">✕</button>
+    </div>
+    <p class="body-text">Measurements in inches. Architectural drop-shoulder silhouette.</p>
+    <p class="eyebrow" style="margin:22px 0 4px;">Tops, Tees, Hoodies &amp; Crewnecks (XS – XXL)</p>
+    <table class="size-table">
+      <thead><tr><th>Size</th><th>Chest</th><th>Length</th><th>Shoulder</th></tr></thead>
+      <tbody>
+        <tr><td>XS</td><td>40"</td><td>26"</td><td>19"</td></tr>
+        <tr><td>S</td><td>42"</td><td>27"</td><td>20"</td></tr>
+        <tr><td>M</td><td>44"</td><td>28"</td><td>21"</td></tr>
+        <tr><td>L</td><td>46"</td><td>29"</td><td>22"</td></tr>
+        <tr><td>XL</td><td>48"</td><td>30"</td><td>23"</td></tr>
+        <tr><td>XXL</td><td>50"</td><td>31"</td><td>24"</td></tr>
+      </tbody>
+    </table>
+    <p class="eyebrow" style="margin:24px 0 4px;">Bottoms, Sweats &amp; Shorts (Waist 28 – 36)</p>
+    <table class="size-table">
+      <thead><tr><th>Size</th><th>Waist</th><th>Hip</th><th>Outseam</th></tr></thead>
+      <tbody>
+        <tr><td>28</td><td>28"–29"</td><td>38"</td><td>40"</td></tr>
+        <tr><td>30</td><td>30"–31"</td><td>40"</td><td>41"</td></tr>
+        <tr><td>32</td><td>32"–33"</td><td>42"</td><td>41.5"</td></tr>
+        <tr><td>34</td><td>34"–35"</td><td>44"</td><td>42"</td></tr>
+        <tr><td>36</td><td>36"–37"</td><td>46"</td><td>42.5"</td></tr>
+      </tbody>
+    </table>
+    <p class="eyebrow" style="margin:24px 0 4px;">Footwear &amp; Sneakers (UK 5 – 12)</p>
+    <table class="size-table">
+      <thead><tr><th>UK</th><th>EU</th><th>US (Men)</th><th>Foot Length</th></tr></thead>
+      <tbody>
+        <tr><td>UK 6</td><td>40</td><td>7</td><td>25.0 cm</td></tr>
+        <tr><td>UK 7</td><td>41</td><td>8</td><td>25.8 cm</td></tr>
+        <tr><td>UK 8</td><td>42</td><td>9</td><td>26.7 cm</td></tr>
+        <tr><td>UK 9</td><td>43</td><td>10</td><td>27.5 cm</td></tr>
+        <tr><td>UK 10</td><td>44</td><td>11</td><td>28.3 cm</td></tr>
+        <tr><td>UK 11</td><td>45</td><td>12</td><td>29.2 cm</td></tr>
+      </tbody>
+    </table>
+  </dialog>
+
+  <script type="module" src="js/app.js?v=20261226"></script>
+</body>
+</html>

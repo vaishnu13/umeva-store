@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>1,332-SKU Master Research Catalog — UMEVA</title>
+  <link rel="icon" type="image/svg+xml" href="assets/symbols/umeva-logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <style>
+    .db-table-wrap { overflow-x: auto; border: 1px solid var(--line-soft); background: var(--surface); }
+    table.db-table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+    table.db-table th, table.db-table td { padding: 12px 14px; border-bottom: 1px solid rgba(255,255,255,0.06); text-align: left; white-space: nowrap; }
+    table.db-table th { position: sticky; top: 0; background: #0c0c0f; color: var(--gold); font-size: 10px; letter-spacing: 0.16em; text-transform: uppercase; }
+    table.db-table tr:hover td { background: rgba(212,180,117,0.04); }
+    .phase-pill { font-size: 10px; padding: 3px 8px; border: 1px solid var(--line); color: var(--gold-light); letter-spacing: 0.08em; }
+    .db-controls { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 20px; align-items: center; }
+    .db-controls input, .db-controls select { background: #0b0b0e; border: 1px solid var(--line-soft); color: var(--ivory); padding: 10px 14px; font-size: 12.5px; }
+    .db-controls input { flex: 1; min-width: 240px; }
+    .db-pager { display: flex; justify-content: space-between; align-items: center; margin-top: 18px; font-size: 12px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <header class="site-header is-scrolled">
+    <div class="header-inner">
+      <div></div>
+      <a href="index.html" class="brand-mark" aria-label="UMEVA">
+        <img src="assets/symbols/umeva-logo.svg" alt="" width="34" height="20" class="brand-crest-img" />
+        <span class="brand-wordmark">UMEVA</span>
+      </a>
+      <div class="header-actions">
+        <a href="collections.html" class="text-btn">Back to Store</a>
+        <a href="UMEVA-1000-MASTER-CATALOG.csv" download class="btn-solid" style="padding:10px 16px;">Download CSV</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Founder Study Database • Zero Third-Party Copyrights</p>
+        <h1>1,332-SKU Master Catalog</h1>
+        <p>Complete research blueprint covering Men, Women, Boys &amp; Youth, Innerwear, Running/Walking/Court Sneakers, Handbags, Caps, and Home Essentials — every single SKU designed solely around UMEVA's locked Forward Strike mark.</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:48px;">
+      <div class="container">
+        <div class="db-controls">
+          <input id="dbSearch" type="search" placeholder="Search SKU, sneaker, cargo, innerwear, towel, ivory..." />
+          <select id="dbDept"><option value="">All Departments</option></select>
+          <select id="dbPhase">
+            <option value="">All Launch Phases</option>
+            <option value="Phase 1: POD">Phase 1: POD (₹0 Upfront)</option>
+            <option value="Phase 2: Cut & Sew">Phase 2: Cut &amp; Sew</option>
+            <option value="Phase 3: Factory">Phase 3: Factory</option>
+          </select>
+          <span id="dbCount" class="catalog-count" style="margin-left:0;">Loading...</span>
+        </div>
+
+        <div class="db-table-wrap">
+          <table class="db-table">
+            <thead>
+              <tr>
+                <th>SKU</th><th>Department</th><th>Category</th><th>Product</th><th>Material</th><th>Fit / Spec</th><th>Sizes</th><th>Logo Placement</th><th>INR</th><th>Phase</th>
+              </tr>
+            </thead>
+            <tbody id="dbBody"></tbody>
+          </table>
+        </div>
+
+        <div class="db-pager">
+          <button class="btn-hairline" type="button" id="prevPage" style="padding:9px 16px;">← Previous</button>
+          <span id="pageInfo">Page 1</span>
+          <button class="btn-hairline" type="button" id="nextPage" style="padding:9px 16px;">Next →</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    let allRows = [];
+    let filtered = [];
+    let page = 0;
+    const perPage = 40;
+
+    function parseCSV(text) {
+      const lines = text.trim().split(/\r?\n/);
+      const headers = lines[0].split(',');
+      return lines.slice(1).map(line => {
+        const vals = [];
+        let cur = '', inQ = false;
+        for (let i = 0; i < line.length; i++) {
+          const ch = line[i];
+          if (ch === '"') { if (inQ && line[i+1] === '"') { cur += '"'; i++; } else inQ = !inQ; }
+          else if (ch === ',' && !inQ) { vals.push(cur); cur = ''; }
+          else cur += ch;
+        }
+        vals.push(cur);
+        const obj = {};
+        headers.forEach((h, idx) => obj[h] = vals[idx] || '');
+        return obj;
+      });
+    }
+
+    function applyFilters() {
+      const q = document.getElementById('dbSearch').value.trim().toLowerCase();
+      const dept = document.getElementById('dbDept').value;
+      const phase = document.getElementById('dbPhase').value;
+      filtered = allRows.filter(r => {
+        if (dept && r.Department !== dept) return false;
+        if (phase && r.Launch_Phase !== phase) return false;
+        if (q && !`${r.SKU} ${r.Department} ${r.Category} ${r.Product_Name} ${r.Material_Fabric}`.toLowerCase().includes(q)) return false;
+        return true;
+      });
+      page = 0;
+      render();
+    }
+
+    function render() {
+      const start = page * perPage;
+      const slice = filtered.slice(start, start + perPage);
+      document.getElementById('dbCount').textContent = `${filtered.length.toLocaleString()} SKUs`;
+      const maxPage = Math.max(1, Math.ceil(filtered.length / perPage));
+      document.getElementById('pageInfo').textContent = `Page ${page + 1} of ${maxPage}`;
+      document.getElementById('dbBody').innerHTML = slice.map(r => `
+        <tr>
+          <td style="color:var(--gold);">${r.SKU}</td>
+          <td>${r.Department}</td>
+          <td>${r.Category}</td>
+          <td style="color:var(--ivory);">${r.Product_Name}</td>
+          <td>${r.Material_Fabric}</td>
+          <td>${r.Fit_Spec}</td>
+          <td>${r.Sizes}</td>
+          <td>${r.Logo_Placement}</td>
+          <td style="color:var(--gold-light);">₹${Number(r.Target_Price_INR).toLocaleString('en-IN')}</td>
+          <td><span class="phase-pill">${r.Launch_Phase}</span></td>
+        </tr>`).join('');
+    }
+
+    fetch('UMEVA-1000-MASTER-CATALOG.csv').then(r => r.text()).then(txt => {
+      allRows = parseCSV(txt);
+      const depts = [...new Set(allRows.map(r => r.Department))];
+      const sel = document.getElementById('dbDept');
+      depts.forEach(d => { const o = document.createElement('option'); o.value = d; o.textContent = d; sel.appendChild(o); });
+      applyFilters();
+    });
+
+    ['dbSearch', 'dbDept', 'dbPhase'].forEach(id => document.getElementById(id).addEventListener('input', applyFilters));
+    document.getElementById('prevPage').addEventListener('click', () => { if (page > 0) { page--; render(); window.scrollTo(0, 260); } });
+    document.getElementById('nextPage').addEventListener('click', () => { if ((page + 1) * perPage < filtered.length) { page++; render(); window.scrollTo(0, 260); } });
+  </script>
+</body>
+</html>

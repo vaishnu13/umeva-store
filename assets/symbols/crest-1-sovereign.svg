@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220" fill="none">
+  <defs>
+    <linearGradient id="c1" x1="36" y1="16" x2="164" y2="204" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f2e1b3"/>
+      <stop offset="50%" stop-color="#cfb070"/>
+      <stop offset="100%" stop-color="#9e7f42"/>
+    </linearGradient>
+  </defs>
+  <!-- Crest 01: Sovereign Shield (Monoline Geometric U-M-V) -->
+  <g stroke="url(#c1)" stroke-width="4.5" stroke-linejoin="miter" stroke-linecap="square">
+    <!-- Outer architectural shield with horned M-peaks -->
+    <path d="M40 54 L40 132 L100 198 L160 132 L160 54 L100 100 Z"/>
+    <!-- Upper crown diamond & shoulders -->
+    <path d="M100 18 L120 40 L100 62 L80 40 Z"/>
+    <path d="M40 54 L80 40"/>
+    <path d="M160 54 L120 40"/>
+    <!-- Central vertical spine + inner V facets -->
+    <path d="M100 62 L100 144"/>
+    <path d="M56 76 L56 124 L100 172 L144 124 L144 76"/>
+    <!-- Geometric inner diagonal wing ribs (subtle U-M-V lattice) -->
+    <path d="M56 76 L88 106 L64 130"/>
+    <path d="M144 76 L112 106 L136 130"/>
+    <!-- Lower core diamond -->
+    <path d="M100 144 L112 156 L100 168 L88 156 Z"/>
+  </g>
+</svg>

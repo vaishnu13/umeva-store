@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220" fill="none">
+  <defs>
+    <linearGradient id="umevaExact" x1="34" y1="16" x2="166" y2="206" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f2e2bc"/>
+      <stop offset="50%" stop-color="#ceb27a"/>
+      <stop offset="100%" stop-color="#a2834b"/>
+    </linearGradient>
+  </defs>
+  <g stroke="url(#umevaExact)" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Outer shield: tall vertical sides curving gently into sharp bottom point -->
+    <path d="M34 50 L34 134 C34 148 42 156 54 166 L100 204 L146 166 C158 156 166 148 166 134 L166 50"/>
+
+    <!-- Top crown diamond -->
+    <path d="M100 18 L124 42 L100 66 L76 42 Z"/>
+
+    <!-- Two curved shoulder arches extending from top diamond sides down to outer horn diagonals -->
+    <path d="M80 42 C66 44 58 50 54 64"/>
+    <path d="M120 42 C134 44 142 50 146 64"/>
+
+    <!-- Outer horned M top diagonals meeting center vertical spine -->
+    <path d="M34 50 L100 100 L166 50"/>
+
+    <!-- Inner vertical M columns -->
+    <path d="M52 86 L52 162"/>
+    <path d="M148 86 L148 162"/>
+
+    <!-- Inner parallel M top diagonals meeting center vertical spine -->
+    <path d="M52 86 L100 124 L148 86"/>
+
+    <!-- Center vertical spine from top diamond down to lower diamond -->
+    <path d="M100 66 L100 148"/>
+
+    <!-- Middle opposing angled legs connecting inner spine outward-downward -->
+    <path d="M100 124 L68 154"/>
+    <path d="M100 124 L132 154"/>
+
+    <!-- Lower hollow diamond touching bottom stem -->
+    <path d="M100 148 L118 168 L100 188 L82 168 Z"/>
+
+    <!-- Short lower stem connecting bottom diamond tip to shield apex -->
+    <path d="M100 188 L100 204"/>
+  </g>
+</svg>

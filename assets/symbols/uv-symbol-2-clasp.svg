@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <defs>
+    <linearGradient id="uv2" x1="25" y1="30" x2="175" y2="170" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f7e7bb"/>
+      <stop offset="50%" stop-color="#d4b475"/>
+      <stop offset="100%" stop-color="#9b7736"/>
+    </linearGradient>
+  </defs>
+  <!-- Abstract UV 02: Couture Clasp — rounded U cradle locked with sharp diagonal V blades -->
+  <path d="M36 46 V108 C36 148 64 176 100 176 C136 176 164 148 164 108 V46" stroke="url(#uv2)" stroke-width="14" stroke-linecap="round"/>
+  <!-- Dark cut channel separating the hidden V blade -->
+  <path d="M52 38 L100 156 L148 38" stroke="#050506" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+  <!-- Sculpted tapered V blade cutting through the U cradle -->
+  <path d="M52 38 L100 154 L148 38 L128 38 L100 112 L72 38 Z" fill="url(#uv2)"/>
+</svg>

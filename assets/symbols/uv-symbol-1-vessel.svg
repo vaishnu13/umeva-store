@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <defs>
+    <linearGradient id="uv1" x1="30" y1="24" x2="170" y2="178" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f7e7bb"/>
+      <stop offset="50%" stop-color="#d4b475"/>
+      <stop offset="100%" stop-color="#9b7736"/>
+    </linearGradient>
+  </defs>
+  <!-- Abstract UV 01: Crowned Vessel — curved U-bowl holding sharp negative-space V-peak -->
+  <path d="M40 52 C40 132 62 164 100 176 C138 164 160 132 160 52 L134 38 L100 120 L66 38 L40 52 Z" fill="url(#uv1)"/>
+  <!-- Inner sharp inverted cutout creating sleek sculptural V-crown -->
+  <path d="M62 60 C62 114 76 142 100 152 C124 142 138 114 138 60 L122 68 L100 128 L78 68 L62 60 Z" fill="#050506"/>
+  <!-- Floating zenith diamond inside V -->
+  <path d="M100 22 L112 40 L100 58 L88 40 Z" fill="url(#uv1)"/>
+</svg>

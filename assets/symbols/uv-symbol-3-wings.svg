@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <defs>
+    <linearGradient id="uv3" x1="22" y1="22" x2="178" y2="178" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f7e7bb"/>
+      <stop offset="50%" stop-color="#d4b475"/>
+      <stop offset="100%" stop-color="#9b7736"/>
+    </linearGradient>
+  </defs>
+  <!-- Abstract UV 03: Zenith Wings — fluid U-crescent fused into razor-sharp V crest -->
+  <path d="M26 76 C26 140 60 176 100 176 C140 176 174 140 174 76 C158 120 132 146 100 146 C68 146 42 120 26 76 Z" fill="url(#uv3)"/>
+  <path d="M100 132 L46 34 L76 48 L100 94 L124 48 L154 34 L100 132 Z" fill="url(#uv3)"/>
+  <path d="M100 28 L109 42 L100 56 L91 42 Z" fill="url(#uv3)"/>
+</svg>

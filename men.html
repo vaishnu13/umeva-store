@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Men — UMEVA</title>
+  <meta name="description" content="UMEVA Men — Heavyweight 240–400 GSM essentials." />
+  <meta name="theme-color" content="#050506" />
+  <link rel="icon" type="image/svg+xml" href="assets/symbols/umeva-logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css?v=20261226" />
+  <script src="https://checkout.razorpay.com/v1/checkout.js" defer></script>
+</head>
+<body data-page="men">
+    <!-- Inter-Page Curtain -->
+  <div class="umeva-curtain" id="umevaCurtain" aria-hidden="true">
+    <img src="assets/symbols/umeva-logo.svg" alt="" />
+  </div>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <button class="icon-btn mobile-menu-btn" id="mobileMenuBtn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mobileNav">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
+          <line x1="3" y1="8" x2="21" y2="8" />
+          <line x1="3" y1="16" x2="21" y2="16" />
+        </svg>
+      </button>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="men.html" class="is-current">Men</a>
+        <a href="women.html">Women</a>
+        <a href="collections.html">Collections</a>
+        <a href="drops.html">Drops</a>
+      </nav>
+
+      <a href="index.html" class="brand-mark" aria-label="UMEVA">
+        <img src="assets/symbols/umeva-logo.svg" alt="" width="34" height="20" class="brand-crest-img" />
+        <span class="brand-wordmark">UMEVA</span>
+      </a>
+
+      <div class="header-actions">
+        <button class="text-btn hide-mobile" id="openSizeGuideHeader" type="button">Sizing</button>
+        <a href="login.html" class="text-btn hide-mobile" id="headerAuthLink">Sign In</a>
+        <button class="text-btn cart-trigger" id="openCartBtn" type="button" aria-label="Shopping Bag">
+          Bag (<span id="cartCount">0</span>)
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <a href="men.html">Men</a>
+      <a href="women.html">Women</a>
+      <a href="collections.html">Collections</a>
+      <a href="drops.html">Drops</a>
+      <button type="button" id="openSizeGuideMobile">Sizing</button>
+    </div>
+  </header>
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Department • Archive 01</p>
+        <h1>Men</h1>
+        <p>Heavyweight 240 GSM tees, 400 GSM French terry hoodies, brushed crewnecks, bottoms, and structured carryalls.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="filter-bar" role="tablist">
+            <button class="filter-pill is-active" type="button" data-filter="men" role="tab" aria-selected="true">All Men</button>
+            <button class="filter-pill" type="button" data-filter="tops" role="tab" aria-selected="false">Tops</button>
+            <button class="filter-pill" type="button" data-filter="outerwear" role="tab" aria-selected="false">Outerwear</button>
+            <button class="filter-pill" type="button" data-filter="bottoms" role="tab" aria-selected="false">Bottoms</button>
+            <button class="filter-pill" type="button" data-filter="innerwear" role="tab" aria-selected="false">Innerwear</button>
+            <button class="filter-pill" type="button" data-filter="objects" role="tab" aria-selected="false">Objects</button>
+          </div>
+        </div>
+        <div class="catalog-toolbar">
+          <input id="catalogSearch" type="search" placeholder="Search Men's pieces or GSM..." />
+          <select id="catalogSort"><option value="featured">Sort: Featured</option><option value="price-asc">Price: Low to High</option><option value="price-desc">Price: High to Low</option></select>
+          <span class="catalog-count" id="catalogCount"></span>
+        </div>
+        <div class="editorial-grid" id="productGrid" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <div>
+        <div class="footer-brand">UMEVA</div>
+        <p class="footer-meta">You-MEH-vah &nbsp;•&nbsp; Soft Luxury &nbsp;•&nbsp; Unisex</p>
+        <p class="footer-meta">Est. 2026 &nbsp;|&nbsp; India → Worldwide</p>
+      </div>
+      <div class="footer-links">
+        <a href="men.html">Men</a>
+        <a href="women.html">Women</a>
+        <a href="collections.html">Collections</a>
+        <a href="drops.html">Drops &amp; 3D Studio</a>
+        <button type="button" class="link-like" id="openSizeGuideFooter">Sizing Guide</button>
+      </div>
+      <div class="footer-links">
+        <a href="https://instagram.com/umeva.in" target="_blank" rel="noopener noreferrer">Instagram @umeva.in</a>
+        <a href="mailto:concierge@umeva.store">concierge@umeva.store</a>
+        <span class="footer-meta">Razorpay &amp; UPI Checkout</span>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 UMEVA. All rights reserved.</span>
+      <span>umeva.store</span>
+    </div>
+  </footer>
+
+  <!-- Shopping Bag Drawer -->
+  <dialog class="drawer-dialog" id="cartDialog" aria-labelledby="cartTitle">
+    <div class="dialog-header">
+      <h2 id="cartTitle">Shopping Bag (<span id="cartDrawerCount">0</span>)</h2>
+      <button class="icon-btn" type="button" data-close-dialog="cartDialog" aria-label="Close bag">✕</button>
+    </div>
+    <div class="drawer-body" id="cartItems"></div>
+    <div class="drawer-footer">
+      <div class="summary-row"><span>Shipping</span><span>Complimentary</span></div>
+      <div class="summary-row total"><span>Total</span><span id="cartTotal">₹0</span></div>
+      <button class="btn-solid full-width" type="button" id="proceedCheckoutBtn">Proceed to Checkout</button>
+      <button class="btn-hairline full-width" type="button" id="whatsappBagBtn">Order via WhatsApp Concierge</button>
+    </div>
+  </dialog>
+
+  <!-- Product Detail Modal -->
+  <dialog class="modal-dialog product-dialog" id="productDialog" aria-labelledby="modalProductTitle">
+    <div class="dialog-header">
+      <span class="eyebrow" id="modalProductCategory" style="margin:0;"></span>
+      <button class="icon-btn" type="button" data-close-dialog="productDialog" aria-label="Close">✕</button>
+    </div>
+    <div class="product-modal-grid">
+      <div class="modal-media">
+        <img id="modalProductImg" src="" alt="" />
+        <model-viewer id="modalModelViewer" class="hidden" camera-controls auto-rotate shadow-intensity="1" environment-image="neutral" alt="UMEVA 3D Product View"></model-viewer>
+      </div>
+      <div class="modal-info">
+        <h2 id="modalProductTitle" class="modal-title"></h2>
+        <p class="modal-price" id="modalProductPrice"></p>
+        <p class="body-text" id="modalProductDesc"></p>
+        <ul class="spec-list" id="modalProductSpecs"></ul>
+        <div class="option-group"><span class="option-label">Color</span><div class="swatch-row" id="modalColorSwatches"></div></div>
+        <div class="option-group"><span class="option-label">Size</span><div class="size-row" id="modalSizeButtons"></div></div>
+        <button class="btn-solid full-width" type="button" id="modalAddToBagBtn">Add to Bag</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Checkout Modal -->
+  <dialog class="modal-dialog checkout-dialog" id="checkoutDialog" aria-labelledby="checkoutTitle">
+    <div class="dialog-header">
+      <h2 id="checkoutTitle">Checkout</h2>
+      <button class="icon-btn" type="button" data-close-dialog="checkoutDialog" aria-label="Close">✕</button>
+    </div>
+    <form class="checkout-form" id="checkoutForm">
+      <div class="checkout-grid">
+        <label>Full Name<input type="text" name="name" required placeholder="Full name" autocomplete="name" /></label>
+        <label>Phone<input type="tel" name="phone" required placeholder="+91 98765 43210" autocomplete="tel" /></label>
+        <label class="span-2">Email<input type="email" name="email" required placeholder="you@example.com" autocomplete="email" /></label>
+        <label class="span-2">Address<input type="text" name="address" required placeholder="House / Street / Area" autocomplete="street-address" /></label>
+        <label>City<input type="text" name="city" required placeholder="Hyderabad" /></label>
+        <label>Pincode<input type="text" name="pincode" required pattern="[0-9]{6}" maxlength="6" placeholder="500001" /></label>
+      </div>
+      <div class="payment-summary">
+        <div class="summary-row total"><span>Total</span><span id="checkoutTotal">₹0</span></div>
+        <p class="checkout-hint">Razorpay UPI / Cards ready. Add your live Key ID in <code>js/config.js</code> after KYC.</p>
+      </div>
+      <div class="checkout-actions">
+        <button class="btn-solid full-width" type="submit">Pay with Razorpay</button>
+        <button class="btn-hairline full-width" type="button" id="checkoutWhatsAppBtn">Confirm via WhatsApp</button>
+      </div>
+      <p class="form-note" id="checkoutMessage" aria-live="polite"></p>
+    </form>
+  </dialog>
+
+  <!-- Size Guide Modal -->
+  <dialog class="modal-dialog" id="sizeGuideDialog" aria-labelledby="sizeGuideTitle">
+    <div class="dialog-header">
+      <h2 id="sizeGuideTitle">Complete Size &amp; Fit Matrix</h2>
+      <button class="icon-btn" type="button" data-close-dialog="sizeGuideDialog" aria-label="Close">✕</button>
+    </div>
+    <p class="body-text">Measurements in inches. Architectural drop-shoulder silhouette.</p>
+    <p class="eyebrow" style="margin:22px 0 4px;">Tops, Tees, Hoodies &amp; Crewnecks (XS – XXL)</p>
+    <table class="size-table">
+      <thead><tr><th>Size</th><th>Chest</th><th>Length</th><th>Shoulder</th></tr></thead>
+      <tbody>
+        <tr><td>XS</td><td>40"</td><td>26"</td><td>19"</td></tr>
+        <tr><td>S</td><td>42"</td><td>27"</td><td>20"</td></tr>
+        <tr><td>M</td><td>44"</td><td>28"</td><td>21"</td></tr>
+        <tr><td>L</td><td>46"</td><td>29"</td><td>22"</td></tr>
+        <tr><td>XL</td><td>48"</td><td>30"</td><td>23"</td></tr>
+        <tr><td>XXL</td><td>50"</td><td>31"</td><td>24"</td></tr>
+      </tbody>
+    </table>
+    <p class="eyebrow" style="margin:24px 0 4px;">Bottoms, Sweats &amp; Shorts (Waist 28 – 36)</p>
+    <table class="size-table">
+      <thead><tr><th>Size</th><th>Waist</th><th>Hip</th><th>Outseam</th></tr></thead>
+      <tbody>
+        <tr><td>28</td><td>28"–29"</td><td>38"</td><td>40"</td></tr>
+        <tr><td>30</td><td>30"–31"</td><td>40"</td><td>41"</td></tr>
+        <tr><td>32</td><td>32"–33"</td><td>42"</td><td>41.5"</td></tr>
+        <tr><td>34</td><td>34"–35"</td><td>44"</td><td>42"</td></tr>
+        <tr><td>36</td><td>36"–37"</td><td>46"</td><td>42.5"</td></tr>
+      </tbody>
+    </table>
+    <p class="eyebrow" style="margin:24px 0 4px;">Footwear &amp; Sneakers (UK 5 – 12)</p>
+    <table class="size-table">
+      <thead><tr><th>UK</th><th>EU</th><th>US (Men)</th><th>Foot Length</th></tr></thead>
+      <tbody>
+        <tr><td>UK 6</td><td>40</td><td>7</td><td>25.0 cm</td></tr>
+        <tr><td>UK 7</td><td>41</td><td>8</td><td>25.8 cm</td></tr>
+        <tr><td>UK 8</td><td>42</td><td>9</td><td>26.7 cm</td></tr>
+        <tr><td>UK 9</td><td>43</td><td>10</td><td>27.5 cm</td></tr>
+        <tr><td>UK 10</td><td>44</td><td>11</td><td>28.3 cm</td></tr>
+        <tr><td>UK 11</td><td>45</td><td>12</td><td>29.2 cm</td></tr>
+      </tbody>
+    </table>
+  </dialog>
+
+  <script type="module" src="js/app.js?v=20261226"></script>
+</body>
+</html>

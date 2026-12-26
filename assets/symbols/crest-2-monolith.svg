@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220" fill="none">
+  <defs>
+    <linearGradient id="c2" x1="36" y1="16" x2="164" y2="204" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f2e1b3"/>
+      <stop offset="50%" stop-color="#cfb070"/>
+      <stop offset="100%" stop-color="#9e7f42"/>
+    </linearGradient>
+  </defs>
+  <!-- Crest 02: Royal Monolith (Double-line geometric shield with U-V symmetry) -->
+  <g stroke="url(#c2)" stroke-width="4.2" stroke-linejoin="miter" stroke-linecap="square">
+    <!-- Outer pointed shield -->
+    <path d="M44 46 L100 84 L156 46 L156 134 L100 198 L44 134 Z"/>
+    <!-- Top apex diamond crown -->
+    <path d="M100 16 L118 36 L100 56 L82 36 Z"/>
+    <path d="M44 46 L68 36 L82 36"/>
+    <path d="M156 46 L132 36 L118 36"/>
+    <!-- Inner rounded-U cradle intersecting central V -->
+    <path d="M62 72 V124 C62 152 80 168 100 176 C120 168 138 152 138 124 V72"/>
+    <path d="M62 72 L100 144 L138 72"/>
+    <path d="M100 56 L100 176"/>
+    <!-- Horizontal precision crossbar -->
+    <path d="M62 110 L100 94 L138 110"/>
+  </g>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <defs>
+    <linearGradient id="g1" x1="20" y1="20" x2="180" y2="180" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f5e4b8"/>
+      <stop offset="50%" stop-color="#d4b475"/>
+      <stop offset="100%" stop-color="#9c7838"/>
+    </linearGradient>
+  </defs>
+  <!-- Pure Symbol 1: Horizon Prism (Zero Letters) -->
+  <path d="M100 18L172 100L100 182L28 100L100 18Z" stroke="url(#g1)" stroke-width="5.5" stroke-linejoin="miter"/>
+  <path d="M100 48L142 100L100 152L58 100L100 48Z" fill="url(#g1)" opacity="0.16"/>
+  <path d="M100 18V182" stroke="url(#g1)" stroke-width="3.5"/>
+  <path d="M28 100L100 78L172 100L100 122L28 100Z" fill="url(#g1)"/>
+</svg>

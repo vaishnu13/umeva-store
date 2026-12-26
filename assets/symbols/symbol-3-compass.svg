@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <defs>
+    <linearGradient id="g3" x1="24" y1="24" x2="176" y2="176" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f5e4b8"/>
+      <stop offset="50%" stop-color="#d4b475"/>
+      <stop offset="100%" stop-color="#9c7838"/>
+    </linearGradient>
+  </defs>
+  <!-- Pure Symbol 3: Sovereign Compass Star (Zero Letters) -->
+  <path d="M100 18C105 72 128 95 182 100C128 105 105 128 100 182C95 128 72 105 18 100C72 95 95 72 100 18Z" fill="url(#g3)"/>
+  <circle cx="100" cy="100" r="18" fill="#050506"/>
+  <circle cx="100" cy="100" r="7" fill="url(#g3)"/>
+  <circle cx="100" cy="100" r="56" stroke="url(#g3)" stroke-width="2.5" opacity="0.55"/>
+</svg>

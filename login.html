@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Member Sign In — UMEVA</title>
+  <meta name="description" content="Sign in with your email to unlock 15% OFF your first UMEVA order." />
+  <meta name="theme-color" content="#050506" />
+  <link rel="icon" type="image/svg+xml" href="assets/symbols/umeva-logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body data-page="login">
+  <div class="umeva-curtain" id="umevaCurtain" aria-hidden="true">
+    <img src="assets/symbols/umeva-logo.svg" alt="" />
+  </div>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header is-scrolled" id="siteHeader">
+    <div class="header-inner">
+      <button class="icon-btn mobile-menu-btn" id="mobileMenuBtn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mobileNav">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
+          <line x1="3" y1="8" x2="21" y2="8" />
+          <line x1="3" y1="16" x2="21" y2="16" />
+        </svg>
+      </button>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="men.html">Men</a>
+        <a href="women.html">Women</a>
+        <a href="collections.html">Collections</a>
+        <a href="drops.html">Drops</a>
+      </nav>
+      <a href="index.html" class="brand-mark" aria-label="UMEVA">
+        <img src="assets/symbols/umeva-logo.svg" alt="" width="34" height="20" class="brand-crest-img" />
+        <span class="brand-wordmark">UMEVA</span>
+      </a>
+      <div class="header-actions">
+        <a href="login.html" class="text-btn hide-mobile is-current" id="headerAuthLink">Sign In</a>
+        <button class="text-btn cart-trigger" id="openCartBtn" type="button" aria-label="Shopping Bag">
+          Bag (<span id="cartCount">0</span>)
+        </button>
+      </div>
+    </div>
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <a href="men.html">Men</a>
+      <a href="women.html">Women</a>
+      <a href="collections.html">Collections</a>
+      <a href="drops.html">Drops</a>
+      <a href="cart.html">Bag</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container" style="text-align:center;">
+        <p class="eyebrow">Private House Membership</p>
+        <h1>Sign In with Email</h1>
+        <p style="margin-inline:auto;">Unlock <strong>15% OFF your first order</strong> (code <code>UMEVA15</code>) plus early access to limited Archive drops.</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:52px;">
+      <div class="container auth-wrap">
+        <div class="auth-card">
+          <form class="auth-form" id="emailLoginForm">
+            <label>
+              Full Name
+              <input id="loginName" type="text" required placeholder="Your full name" autocomplete="name" />
+            </label>
+            <label>
+              Email Address
+              <input id="loginEmail" type="email" required placeholder="you@example.com" autocomplete="email" />
+            </label>
+            <button class="btn-solid full-width" type="submit">Continue with Email &amp; Unlock 15% OFF</button>
+          </form>
+
+          <div id="memberStatusBox" class="hidden" style="text-align:center;">
+            <span class="member-badge">Active Member • 15% First-Order Eligible</span>
+            <h2 id="memberNameDisplay" style="font-family:var(--serif);font-size:32px;font-weight:400;margin:0 0 6px;"></h2>
+            <p id="memberEmailDisplay" class="body-text" style="margin:0 0 24px;"></p>
+            <div style="display:grid;gap:10px;">
+              <a href="cart.html" class="btn-solid full-width">Go to Shopping Bag (UMEVA15 Ready)</a>
+              <button type="button" class="btn-hairline full-width" id="signOutBtn">Sign Out</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

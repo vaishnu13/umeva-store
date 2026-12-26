@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 150" fill="none">
+  <defs>
+    <linearGradient id="umevaStrikeGold" x1="20" y1="120" x2="244" y2="24" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#c6a564"/>
+      <stop offset="50%" stop-color="#ebd5a0"/>
+      <stop offset="100%" stop-color="#f5e7c2"/>
+    </linearGradient>
+  </defs>
+  <!-- UMEVA Official Symbol — Forward Strike (U→V Kinetic Mark) -->
+  <path d="M20 112 L68 38 L94 38 L66 86 C58 100 72 106 84 94 L128 48 L148 76 L244 24 L144 118 L122 86 L92 116 C64 138 14 132 20 112 Z" fill="url(#umevaStrikeGold)"/>
+</svg>
